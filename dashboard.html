@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard | PhotoSpeaks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dash">
+  <header class="nav">
+    <div class="logo">Photo<span>Speaks</span></div>
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="history.html">History</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="tutorial.html">Tutorial</a>
+      <button class="btn-outline small" onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <main class="dashboard-grid">
+    <section class="card glass">
+      <h2>Hi, <span id="userName">User</span> 👋</h2>
+      <p class="muted">Upload a photo and type the text you want it to speak. This demo saves to your history locally.</p>
+      <form id="uploadForm" class="stack" novalidate>
+        <label class="label">Choose photo</label>
+        <input id="photoUpload" type="file" accept="image/*" required />
+        <label class="label">Your text</label>
+        <textarea id="photoText" rows="4" placeholder="Type the speech..." required></textarea>
+        <button type="submit" class="btn">Save to History</button>
+        <div id="uploadMsg" class="success hidden">Saved!</div>
+      </form>
+    </section>
+
+    <section class="card glass">
+      <h3>Preview</h3>
+      <div class="preview">
+        <img id="previewImg" alt="preview" />
+        <div class="bubble" id="previewText">Your speech will appear here…</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

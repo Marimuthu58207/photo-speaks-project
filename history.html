@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>History | PhotoSpeaks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="content-page">
+  <header class="nav">
+    <div class="logo">Photo<span>Speaks</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="history.html">History</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="tutorial.html">Tutorial</a>
+      <button class="btn-outline small" onclick="logout()">Logout</button>
+    </nav>
+  </header>
+
+  <main class="list-wrap">
+    <h2>Your Saved Items</h2>
+    <div id="historyList" class="grid-cards"></div>
+    <p id="emptyHistory" class="muted hidden">No items yet. Create one from Dashboard.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | PhotoSpeaks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="form-page">
+  <header class="nav">
+    <div class="logo">Photo<span>Speaks</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="about.html">About</a>
+      <a class="active" href="contact.html">Contact</a>
+      <a class="btn small" href="signup.html">Sign up</a>
+      <a class="btn-outline small" href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="form-wrap">
+    <div class="glass card">
+      <h2>Contact us</h2>
+      <form class="stack" onsubmit="event.preventDefault(); alert('This demo stores feedback locally — use Feedback page to view.');">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Your email" required />
+        <textarea rows="4" placeholder="Message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign up | PhotoSpeaks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="form-page">
+  <header class="nav">
+    <div class="logo">Photo<span>Speaks</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="tutorial.html">Tutorial</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn small active" href="signup.html">Sign up</a>
+      <a class="btn-outline small" href="login.html">Log in</a>
+    </nav>
+  </header>
+
+  <main class="form-wrap">
+    <div class="glass card pop">
+      <h2>Create your account</h2>
+      <form id="signupForm" novalidate>
+        <input id="signupName" type="text" placeholder="Full name" required />
+        <input id="signupEmail" type="email" placeholder="Email" required />
+        <input id="signupPassword" type="password" placeholder="Password (min 6 chars)" required minlength="6" />
+        <button type="submit" class="btn full">Sign up</button>
+        <p class="muted">Already have an account? <a href="login.html">Log in</a></p>
+        <div id="signupError" class="error hidden"></div>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
